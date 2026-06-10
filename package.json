@@ -1,0 +1,17 @@
+{
+  "name": "vahid-dev-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio site with Node.js backend, React frontend, dark mode, live chat, and role-based admin panel.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "node",
+    "react",
+    "admin-panel"
+  ],
+  "author": "Vahid-dev",
+  "license": "MIT"
+}
